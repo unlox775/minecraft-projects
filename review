@@ -1,0 +1,17 @@
+#!/usr/bin/env python3
+"""One-command headless review loop. See specs/002-headless-review.md."""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "projects" / "mc-harness" / "src"))
+
+from mc_harness.cli import main
+
+args = sys.argv[1:]
+if not args or args[0] != "review":
+    args = ["review", *args]
+raise SystemExit(main(args))

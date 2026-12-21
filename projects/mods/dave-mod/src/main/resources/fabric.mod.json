@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "dave_mod",
+  "version": "${version}",
+  "name": "Dave Mod",
+  "description": "Lab Fabric mod. Adds ridge-hills tall oaks with side shoots, mushrooms, hill arches, and taller ridge-hills terrain. The datapack stays the placement and surface reference.",
+  "authors": ["minecraft-projects"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["lab.davemod.DaveMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

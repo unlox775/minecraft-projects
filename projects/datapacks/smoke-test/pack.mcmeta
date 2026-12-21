@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Lab smoke test: custom studio biome on vanilla terrain",
+    "min_format": 129,
+    "max_format": 129
+  }
+}

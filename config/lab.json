@@ -1,0 +1,10 @@
+{
+  "minecraft_version": "26.4.1",
+  "data_pack_format": 129,
+  "resource_pack_format": 104,
+  "java_major": 25,
+  "default_seed": "1",
+  "server_port": 25565,
+  "server_memory": "4G",
+  "namespace": "lab"
+}

@@ -1,0 +1,14 @@
+---
+description: Spec-driven Minecraft lab conventions
+alwaysApply: true
+---
+
+# Minecraft lab
+
+- Read `AGENTS.md` and the relevant `SPEC.md` before changing a project.
+- Prefer datapacks for biomes and terrain. Use the three-layer model: material rules, block placement, density. Mesa is the reference. Biome JSON does not sculpt hills.
+- Pin to `config/lab.json`. Extract vanilla data from the pinned jar before editing worldgen.
+- Use `./mc` for fetch, extract, pack, instance, and server work.
+- Keep jars, worlds, and assets in `.cache/` and `instances/`.
+- Recreate worlds after worldgen edits. `/reload` is not enough.
+- If a preview disagrees with Minecraft, trust Minecraft and record the gap.

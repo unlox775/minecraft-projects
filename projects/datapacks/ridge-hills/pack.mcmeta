@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Lab ridge-hills: Overworld biome plus a density tweak on copied Overworld noise",
+    "min_format": 129,
+    "max_format": 129
+  }
+}

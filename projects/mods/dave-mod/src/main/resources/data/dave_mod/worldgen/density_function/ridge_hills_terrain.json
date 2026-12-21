@@ -1,0 +1,22 @@
+{
+  "type": "dave_mod:ridge_hills_terrain",
+  "base": "minecraft:overworld/final_density",
+  "temperature": "minecraft:overworld/temperature",
+  "humidity": "minecraft:overworld/vegetation",
+  "continentalness": "minecraft:overworld/continents",
+  "erosion": "minecraft:overworld/erosion",
+  "depth": "minecraft:overworld/depth",
+  "weirdness": "minecraft:overworld/ridges",
+  "jagged": {
+    "type": "minecraft:noise",
+    "noise": "minecraft:jagged",
+    "xz_scale": 1500.0,
+    "y_scale": 0.0
+  },
+  "vertical_scale": 2.15,
+  "ridge_boost": 0.22,
+  "peak_boost": 0.12,
+  "sea_level": 63.0,
+  "fade_start": 176.0,
+  "fade_end": 216.0
+}
